@@ -1,0 +1,33 @@
+# JARVIS Agent — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Telegram Bot
+python-telegram-bot==21.10
+
+# Local LLM (Ollama)
+ollama==0.6.2
+
+# Browser automation
+playwright>=1.49.0
+
+# Google Drive API
+google-api-python-client>=2.154.0
+google-auth-oauthlib>=1.2.1
+google-auth-httplib2>=0.2.0
+
+# Desktop automation & screenshots
+pyautogui==0.9.54
+
+# Task scheduling
+APScheduler==3.11.2
+
+# Configuration
+python-dotenv==1.0.1
+PyYAML==6.0.2
+
+# System monitoring
+psutil>=6.1.0
+nvidia-ml-py>=12.560.30
+
+# Image handling
+Pillow>=11.0.0

@@ -1,0 +1,33 @@
+# Secrets — NEVER commit these
+.env
+auth/credentials.json
+auth/token.json
+
+# Generated directories
+downloads/
+screenshots/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

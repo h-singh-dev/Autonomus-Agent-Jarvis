@@ -1,0 +1,29 @@
+# JARVIS Agent Configuration
+# Edit these values to customize behavior
+
+wake_word: "jarvis"
+sleep_word: "sleep"
+
+# Paths (relative to project root)
+download_path: "./downloads"
+screenshot_path: "./screenshots"
+log_path: "./logs"
+
+# Ollama LLM settings
+ollama_model: "llama3"
+ollama_host: "http://localhost:11434"
+
+# Agent settings
+max_history: 50
+command_timeout: 30
+
+# Commands that will be blocked for safety
+dangerous_commands:
+  - "format"
+  - "rm -rf"
+  - "del /f /s /q"
+  - "shutdown"
+  - "restart"
+  - "rmdir /s"
+  - "diskpart"
+  - "reg delete"
