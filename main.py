@@ -161,6 +161,13 @@ def main():
 
 if __name__ == '__main__':
     try:
+        # Create and set event loop for Python 3.12+ compatibility
+        try:
+            loop = asyncio.get_event_loop()
+        except RuntimeError:
+            loop = asyncio.new_event_loop()
+            asyncio.set_event_loop(loop)
+            
         main()
     except KeyboardInterrupt:
         logger.info("Process interrupted. Exiting.")
