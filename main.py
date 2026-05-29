@@ -37,6 +37,10 @@ logging.basicConfig(
 )
 logger = logging.getLogger('jarvis.main')
 
+# Silence verbose polling logs from httpx and telegram
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("telegram").setLevel(logging.WARNING)
+
 
 async def post_init(application) -> None:
     """Pre-init logic before the bot starts polling."""
@@ -110,13 +114,6 @@ def print_cli_banner(config):
 
 def main():
     """Application main entry point."""
-    # Ensure a loop exists for current thread (required for Python 3.12+ / 3.14 on Windows)
-    try:
-        asyncio.get_event_loop()
-    except RuntimeError:
-        loop = asyncio.new_event_loop()
-        asyncio.set_event_loop(loop)
-
     # 1. Load config
     config = get_config()
     print_cli_banner(config)
